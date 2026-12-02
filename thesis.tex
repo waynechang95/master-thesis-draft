@@ -108,7 +108,9 @@
 
 \backmatter
 
-%\addcontentsline{toc}{chapter}{\bibname}
+\cleardoublepage
+\ifdefined\phantomsection\phantomsection\fi
+\addcontentsline{toc}{chapter}{\bibname}
 \bibliographystyle{abbrv}
 
 % input your reference here
