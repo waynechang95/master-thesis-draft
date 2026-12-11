@@ -1,6 +1,5 @@
 \begin{abstractEN}
 
-  Test
+In multi-step tasks, language model agents select tools from a limited candidate list using the task request and previous tool responses. This study evaluates lexical and semantic retrieval, field dependencies in public tool specifications, and the order of historical tool calls. On 500 ToolBench development tasks, reranking the top 30 fused retrieval candidates increased All@10 from 50.20\% to 62.00\%. At 731 labeled BFCL turn starts, adding public schema relations to the reranking pipeline increased All@10 from 86.63\% to 86.73\%. In paired closed-loop runs with the 31B generator, graph augmentation did not change task outcomes among jointly completed tasks. We define tool invocation inertia as a preference over next tools informed by past invocation sequences. To isolate the contribution of transition direction, an offline pilot compared undirected adjacency with directed transitions derived from the same historical trajectories while holding the graph and candidate set fixed. Direction changed the candidate order in one of four scorable states. The reference next tool retained the top rank in every state. The pilot shows that invocation direction can affect candidate ordering. Its effect on next-tool identification and task completion requires further evaluation.
 
 \end{abstractEN}
-
