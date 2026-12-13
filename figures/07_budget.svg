@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 423" width="1000" height="423">
+<title>候選預算、任務成功與生成模型成本</title>
+<defs><marker id="a0" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#14283C"/></marker><marker id="a1" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#425669"/></marker><marker id="a2" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#006766"/></marker><marker id="a3" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#94A5B3"/></marker><marker id="a4" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#ffffff"/></marker>
+</defs><style>text{font-family:"Helvetica Neue","Hiragino Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif}</style>
+<rect width="100%" height="100%" fill="white"/>
+<text x="15" y="33" font-size="25" font-weight="700" text-anchor="start" fill="#14283C">同一工具池下的三種候選策略</text>
+<text x="986" y="33" font-size="21" font-weight="400" text-anchor="end" fill="#425669">BFCL 開發集 200 題</text>
+<text x="345" y="89" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">確認成功題數</text>
+<text x="345" y="121" font-size="21" font-weight="400" text-anchor="middle" fill="#425669">共 200 題</text>
+<path d="M242.0 145V368" stroke="#94A5B3" fill="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="242.0" y="403" font-size="20" font-weight="400" text-anchor="middle" fill="#425669">0</text>
+<path d="M344.0 145V368" stroke="#94A5B3" fill="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="344.0" y="403" font-size="20" font-weight="400" text-anchor="middle" fill="#425669">100</text>
+<path d="M446.0 145V368" stroke="#94A5B3" fill="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="446.0" y="403" font-size="20" font-weight="400" text-anchor="middle" fill="#425669">200</text>
+<rect x="242" y="160" width="159.12" height="26" fill="#425669" stroke="none" stroke-width="1.8" rx="0"/>
+<text x="392.12" y="180" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">156</text>
+<rect x="242" y="244" width="36.72" height="26" fill="#006766" stroke="none" stroke-width="1.8" rx="0"/>
+<text x="288.72" y="264" font-size="21" font-weight="700" text-anchor="start" fill="#14283C">36</text>
+<rect x="242" y="328" width="2.04" height="26" fill="#425669" stroke="none" stroke-width="1.8" rx="0"/>
+<text x="254.04" y="348" font-size="21" font-weight="700" text-anchor="start" fill="#14283C">2</text>
+<text x="605" y="89" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">Gemma 輸入</text>
+<text x="605" y="121" font-size="21" font-weight="400" text-anchor="middle" fill="#425669">百萬 token</text>
+<path d="M502.0 145V368" stroke="#94A5B3" fill="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="502.0" y="403" font-size="20" font-weight="400" text-anchor="middle" fill="#425669">0</text>
+<path d="M604.0 145V368" stroke="#94A5B3" fill="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="604.0" y="403" font-size="20" font-weight="400" text-anchor="middle" fill="#425669">25</text>
+<path d="M706.0 145V368" stroke="#94A5B3" fill="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="706.0" y="403" font-size="20" font-weight="400" text-anchor="middle" fill="#425669">50</text>
+<rect x="502" y="160" width="192.8616" height="26" fill="#425669" stroke="none" stroke-width="1.8" rx="0"/>
+<text x="685.8616" y="180" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">47.27</text>
+<rect x="502" y="244" width="17.788800000000002" height="26" fill="#006766" stroke="none" stroke-width="1.8" rx="0"/>
+<text x="529.7888" y="264" font-size="21" font-weight="700" text-anchor="start" fill="#14283C">4.36</text>
+<rect x="502" y="328" width="10.5264" height="26" fill="#425669" stroke="none" stroke-width="1.8" rx="0"/>
+<text x="522.5264" y="348" font-size="21" font-weight="700" text-anchor="start" fill="#14283C">2.58</text>
+<text x="863" y="89" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">Gemma 累計時間</text>
+<text x="863" y="121" font-size="21" font-weight="400" text-anchor="middle" fill="#425669">小時</text>
+<path d="M760.0 145V368" stroke="#94A5B3" fill="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="760.0" y="403" font-size="20" font-weight="400" text-anchor="middle" fill="#425669">0</text>
+<path d="M862.0 145V368" stroke="#94A5B3" fill="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="862.0" y="403" font-size="20" font-weight="400" text-anchor="middle" fill="#425669">6</text>
+<path d="M964.0 145V368" stroke="#94A5B3" fill="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="964.0" y="403" font-size="20" font-weight="400" text-anchor="middle" fill="#425669">12</text>
+<rect x="760" y="160" width="148.75" height="26" fill="#425669" stroke="none" stroke-width="1.8" rx="0"/>
+<text x="899.75" y="180" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">8.75</text>
+<rect x="760" y="244" width="172.54999999999998" height="26" fill="#006766" stroke="none" stroke-width="1.8" rx="0"/>
+<text x="923.55" y="264" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">10.15</text>
+<rect x="760" y="328" width="179.01" height="26" fill="#425669" stroke="none" stroke-width="1.8" rx="0"/>
+<text x="930.01" y="348" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">10.53</text>
+<text x="15" y="170" font-size="23" font-weight="700" text-anchor="start" fill="#14283C">全工具池</text>
+<text x="15" y="199" font-size="20" font-weight="400" text-anchor="start" fill="#425669">128 項</text>
+<text x="15" y="254" font-size="23" font-weight="700" text-anchor="start" fill="#006766">BM25</text>
+<text x="15" y="283" font-size="20" font-weight="400" text-anchor="start" fill="#425669">前 10 項</text>
+<text x="15" y="338" font-size="23" font-weight="700" text-anchor="start" fill="#14283C">BM25 ＋ LAYA</text>
+<text x="15" y="367" font-size="20" font-weight="400" text-anchor="start" fill="#425669">前 30 項重排取 10 項</text>
+</svg>

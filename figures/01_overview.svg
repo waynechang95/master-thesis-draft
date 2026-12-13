@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 551" width="1000" height="551">
+<title>工具篩選的決策流程與四項研究問題</title>
+<defs><marker id="a0" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#14283C"/></marker><marker id="a1" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#425669"/></marker><marker id="a2" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#006766"/></marker><marker id="a3" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#94A5B3"/></marker><marker id="a4" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#ffffff"/></marker>
+</defs><style>text{font-family:"Helvetica Neue","Hiragino Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif}</style>
+<rect width="100%" height="100%" fill="white"/>
+<text x="14" y="32" font-size="24" font-weight="700" text-anchor="start" fill="#006766">(a)</text>
+<text x="60" y="32" font-size="25" font-weight="700" text-anchor="start" fill="#14283C">工具篩選與呼叫流程</text>
+<text x="986" y="32" font-size="21" font-weight="400" text-anchor="end" fill="#425669">閉環執行</text>
+<path d="M595 101V64H690" stroke="#14283C" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="704" y="72" font-size="22" font-weight="700" text-anchor="start" fill="#14283C">回覆使用者</text>
+<rect x="15" y="101" width="183" height="86" fill="#ffffff" stroke="#425669" stroke-width="1.8" rx="6"/>
+<text x="106.5" y="138.0" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">可見狀態</text>
+<text x="106.5" y="168.0" font-size="21" font-weight="400" text-anchor="middle" fill="#425669">指令與歷史</text>
+<rect x="244" y="101" width="197" height="86" fill="#E1F3F0" stroke="#006766" stroke-width="1.8" rx="6"/>
+<text x="342.5" y="138.0" font-size="23" font-weight="700" text-anchor="middle" fill="#006766">篩選工具</text>
+<text x="342.5" y="168.0" font-size="21" font-weight="400" text-anchor="middle" fill="#14283C">至多保留 K 項</text>
+<rect x="488" y="101" width="214" height="86" fill="#ffffff" stroke="#425669" stroke-width="1.8" rx="6"/>
+<text x="595.0" y="138.0" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">生成模型</text>
+<text x="595.0" y="168.0" font-size="21" font-weight="400" text-anchor="middle" fill="#425669">選工具並填參數</text>
+<rect x="750" y="101" width="234" height="86" fill="#ffffff" stroke="#425669" stroke-width="1.8" rx="6"/>
+<text x="867.0" y="138.0" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">執行環境</text>
+<text x="867.0" y="168.0" font-size="21" font-weight="400" text-anchor="middle" fill="#425669">執行工具並回傳</text>
+<path d="M198 144H241" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<path d="M441 144H485" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<path d="M702 144H747" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<text x="342" y="68" font-size="22" font-weight="700" text-anchor="middle" fill="#006766">工具池與文件</text>
+<path d="M342 75V98" stroke="#006766" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
+<path d="M867 187V222H106V190" stroke="#006766" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
+<rect x="293" y="203" width="403" height="37" fill="#ffffff" stroke="none" stroke-width="1.8" rx="0"/>
+<text x="495" y="230" font-size="22" font-weight="700" text-anchor="middle" fill="#006766">將回應寫入歷史，進入下一步</text>
+<path d="M14 259H986" stroke="#94A5B3" fill="none" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="14" y="300" font-size="24" font-weight="700" text-anchor="start" fill="#006766">(b)</text>
+<text x="60" y="300" font-size="25" font-weight="700" text-anchor="start" fill="#14283C">各研究問題的主要評估單位</text>
+<text x="986" y="300" font-size="21" font-weight="400" text-anchor="end" fill="#425669">依決策時點排列</text>
+<rect x="14" y="320" width="972" height="54" fill="#F0F3F6" stroke="none" stroke-width="1.8" rx="0"/>
+<text x="34" y="355" font-size="23" font-weight="700" text-anchor="start" fill="#006766">RQ1</text>
+<text x="126" y="355" font-size="22" font-weight="700" text-anchor="start" fill="#14283C">ToolBench 初始指令</text>
+<text x="423" y="355" font-size="22" font-weight="400" text-anchor="start" fill="#425669">首次篩選後</text>
+<path d="M620 347h43" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<text x="694" y="355" font-size="22" font-weight="400" text-anchor="start" fill="#14283C">整題參考工具的覆蓋</text>
+<text x="34" y="410" font-size="23" font-weight="700" text-anchor="start" fill="#006766">RQ2</text>
+<text x="126" y="410" font-size="22" font-weight="700" text-anchor="start" fill="#14283C">BFCL 回合起點</text>
+<text x="423" y="410" font-size="22" font-weight="400" text-anchor="start" fill="#425669">圖擴展與重排後</text>
+<path d="M620 402h43" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<text x="694" y="410" font-size="22" font-weight="400" text-anchor="start" fill="#14283C">參考工具的補回與擠出</text>
+<rect x="14" y="430" width="972" height="54" fill="#F0F3F6" stroke="none" stroke-width="1.8" rx="0"/>
+<text x="34" y="465" font-size="23" font-weight="700" text-anchor="start" fill="#006766">RQ4</text>
+<text x="126" y="465" font-size="22" font-weight="700" text-anchor="start" fill="#14283C">BFCL 單工具回應後</text>
+<text x="423" y="465" font-size="22" font-weight="400" text-anchor="start" fill="#425669">歷史權重重排後</text>
+<path d="M620 457h43" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<text x="694" y="465" font-size="22" font-weight="400" text-anchor="start" fill="#14283C">下一項參考工具的名次</text>
+<text x="34" y="520" font-size="23" font-weight="700" text-anchor="start" fill="#006766">RQ3</text>
+<text x="126" y="520" font-size="22" font-weight="700" text-anchor="start" fill="#14283C">BFCL 完整任務</text>
+<text x="423" y="520" font-size="22" font-weight="400" text-anchor="start" fill="#425669">任務結束後</text>
+<path d="M620 512h43" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<text x="694" y="520" font-size="22" font-weight="400" text-anchor="start" fill="#14283C">任務成敗與推論成本</text>
+</svg>

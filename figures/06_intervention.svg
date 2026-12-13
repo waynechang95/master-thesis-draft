@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 523" width="1000" height="523">
+<title>BFCL 圖擴展的觸發、入選與參考工具補回</title>
+<defs><marker id="a0" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#14283C"/></marker><marker id="a1" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#425669"/></marker><marker id="a2" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#006766"/></marker><marker id="a3" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#94A5B3"/></marker><marker id="a4" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#ffffff"/></marker>
+</defs><style>text{font-family:"Helvetica Neue","Hiragino Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif}</style>
+<rect width="100%" height="100%" fill="white"/>
+<text x="14" y="34" font-size="24" font-weight="700" text-anchor="start" fill="#006766">(a)</text>
+<text x="60" y="34" font-size="25" font-weight="700" text-anchor="start" fill="#14283C">圖擴展各階段的回合起點數</text>
+<text x="986" y="34" font-size="21" font-weight="400" text-anchor="end" fill="#425669">734 個回合起點</text>
+<text x="17" y="93" font-size="23" font-weight="400" text-anchor="start" fill="#14283C">全部回合起點</text>
+<rect x="250" y="71" width="636" height="28" fill="#F0F3F6" stroke="none" stroke-width="1.8" rx="0"/>
+<rect x="250" y="71" width="636.0" height="28" fill="#425669" stroke="none" stroke-width="1.8" rx="0"/>
+<text x="975" y="94" font-size="25" font-weight="700" text-anchor="end" fill="#14283C">734</text>
+<text x="17" y="148" font-size="23" font-weight="400" text-anchor="start" fill="#14283C">種子具有相鄰工具</text>
+<rect x="250" y="126" width="636" height="28" fill="#F0F3F6" stroke="none" stroke-width="1.8" rx="0"/>
+<rect x="250" y="126" width="421.9782016348774" height="28" fill="#425669" stroke="none" stroke-width="1.8" rx="0"/>
+<text x="975" y="149" font-size="25" font-weight="700" text-anchor="end" fill="#14283C">487</text>
+<text x="17" y="203" font-size="23" font-weight="400" text-anchor="start" fill="#14283C">新增候選工具</text>
+<rect x="250" y="181" width="636" height="28" fill="#F0F3F6" stroke="none" stroke-width="1.8" rx="0"/>
+<rect x="250" y="181" width="170.69754768392372" height="28" fill="#425669" stroke="none" stroke-width="1.8" rx="0"/>
+<text x="975" y="204" font-size="25" font-weight="700" text-anchor="end" fill="#14283C">197</text>
+<text x="17" y="258" font-size="23" font-weight="700" text-anchor="start" fill="#14283C">新增工具進入前十名</text>
+<rect x="250" y="236" width="636" height="28" fill="#F0F3F6" stroke="none" stroke-width="1.8" rx="0"/>
+<rect x="250" y="236" width="40.724795640326974" height="28" fill="#006766" stroke="none" stroke-width="1.8" rx="0"/>
+<text x="975" y="259" font-size="25" font-weight="700" text-anchor="end" fill="#006766">47</text>
+<path d="M14 293H986" stroke="#94A5B3" fill="none" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="14" y="333" font-size="24" font-weight="700" text-anchor="start" fill="#006766">(b)</text>
+<text x="60" y="333" font-size="25" font-weight="700" text-anchor="start" fill="#14283C">參考工具的補回、擠出與完整覆蓋率</text>
+<text x="986" y="333" font-size="21" font-weight="400" text-anchor="end" fill="#425669">731 個有標註起點</text>
+<text x="175" y="389" font-size="23" font-weight="700" text-anchor="middle" fill="#425669">補回參考工具</text>
+<text x="175" y="442" font-size="32" font-weight="700" text-anchor="middle" fill="#006766">1 次</text>
+<text x="464" y="389" font-size="23" font-weight="700" text-anchor="middle" fill="#425669">擠出參考工具</text>
+<text x="464" y="442" font-size="32" font-weight="700" text-anchor="middle" fill="#14283C">0 次</text>
+<text x="805" y="389" font-size="23" font-weight="700" text-anchor="middle" fill="#425669">逐題平均 All@10</text>
+<text x="805" y="442" font-size="32" font-weight="700" text-anchor="middle" fill="#006766">86.63% → 86.73%</text>
+<path d="M318 362V457" stroke="#94A5B3" fill="none" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M604 362V457" stroke="#94A5B3" fill="none" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="500" y="501" font-size="22" font-weight="400" text-anchor="middle" fill="#14283C">任務 102 第五回合　由 resolve_ticket 反查並補回 create_ticket</text>
+</svg>
