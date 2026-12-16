@@ -1,18 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 538" width="1000" height="538">
 <title>歷史方向消融的樣本篩選與參考工具名次</title>
 <defs><marker id="a0" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#14283C"/></marker><marker id="a1" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#425669"/></marker><marker id="a2" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#006766"/></marker><marker id="a3" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#94A5B3"/></marker><marker id="a4" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#ffffff"/></marker>
-</defs><style>text{font-family:"Helvetica Neue","Hiragino Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif}</style>
-<rect width="100%" height="100%" fill="white"/>
+</defs><style>text{font-family:"Nimbus Roman No9 L","AR PL KaitiM Big5","Times","BiauKaiTC",serif}</style>
 <text x="14" y="34" font-size="24" font-weight="700" text-anchor="start" fill="#006766">(a)</text>
 <text x="60" y="34" font-size="25" font-weight="700" text-anchor="start" fill="#14283C">回合內決策點的篩選</text>
 <text x="986" y="34" font-size="21" font-weight="400" text-anchor="end" fill="#425669">24 題已結案的圖組軌跡</text>
-<rect x="17" y="62" width="242" height="88" fill="#ffffff" stroke="#425669" stroke-width="1.8" rx="6"/>
+<rect x="17" y="62" width="242" height="88" fill="#ffffff" fill-opacity="0.25" stroke="#425669" stroke-width="1.8" rx="6"/>
 <text x="138.0" y="100.0" font-size="25" font-weight="700" text-anchor="middle" fill="#14283C">127 個狀態</text>
 <text x="138.0" y="130.0" font-size="21" font-weight="400" text-anchor="middle" fill="#425669">單一工具成功回應後</text>
-<rect x="379" y="62" width="242" height="88" fill="#ffffff" stroke="#425669" stroke-width="1.8" rx="6"/>
+<rect x="379" y="62" width="242" height="88" fill="#ffffff" fill-opacity="0.25" stroke="#425669" stroke-width="1.8" rx="6"/>
 <text x="500.0" y="100.0" font-size="25" font-weight="700" text-anchor="middle" fill="#14283C">28 個狀態</text>
 <text x="500.0" y="130.0" font-size="21" font-weight="400" text-anchor="middle" fill="#425669">前綴通過比對</text>
-<rect x="741" y="62" width="242" height="88" fill="#E1F3F0" stroke="#006766" stroke-width="1.8" rx="6"/>
+<rect x="741" y="62" width="242" height="88" fill="#E1F3F0" fill-opacity="0.25" stroke="#006766" stroke-width="1.8" rx="6"/>
 <text x="862.0" y="100.0" font-size="25" font-weight="700" text-anchor="middle" fill="#006766">4 個狀態</text>
 <text x="862.0" y="130.0" font-size="21" font-weight="400" text-anchor="middle" fill="#14283C">僅餘一項參考呼叫</text>
 <path d="M259 106H376" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
@@ -30,7 +29,7 @@
 <text x="673" y="323" font-size="22" font-weight="700" text-anchor="middle" fill="#425669">原圖基準</text>
 <text x="801" y="323" font-size="22" font-weight="700" text-anchor="middle" fill="#425669">無向相鄰</text>
 <text x="933" y="323" font-size="22" font-weight="700" text-anchor="middle" fill="#425669">有向轉移</text>
-<rect x="14" y="338" width="972" height="46" fill="#F0F3F6" stroke="none" stroke-width="1.8" rx="0"/>
+<rect x="14" y="338" width="972" height="46" fill="#F0F3F6" fill-opacity="0.25" stroke="none" stroke-width="1.8" rx="0"/>
 <text x="170" y="369" font-size="23" font-weight="400" text-anchor="middle" fill="#14283C">查詢股票</text>
 <path d="M286 361h54" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
 <text x="462" y="369" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">下單</text>
@@ -43,7 +42,7 @@
 <text x="673" y="416" font-size="25" font-weight="700" text-anchor="middle" fill="#006766">1</text>
 <text x="801" y="416" font-size="25" font-weight="700" text-anchor="middle" fill="#006766">1</text>
 <text x="933" y="416" font-size="25" font-weight="700" text-anchor="middle" fill="#006766">1</text>
-<rect x="14" y="432" width="972" height="46" fill="#F0F3F6" stroke="none" stroke-width="1.8" rx="0"/>
+<rect x="14" y="432" width="972" height="46" fill="#F0F3F6" fill-opacity="0.25" stroke="none" stroke-width="1.8" rx="0"/>
 <text x="170" y="463" font-size="23" font-weight="400" text-anchor="middle" fill="#14283C">查詢票價</text>
 <path d="M286 455h54" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
 <text x="462" y="463" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">訂票</text>

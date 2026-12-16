@@ -1,64 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 592" width="1000" height="592">
-<title>固定重播與閉環執行的歷史來源</title>
-<defs><marker id="a0" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#14283C"/></marker><marker id="a1" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#425669"/></marker><marker id="a2" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#006766"/></marker><marker id="a3" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#94A5B3"/></marker><marker id="a4" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#ffffff"/></marker>
-</defs><style>text{font-family:"Helvetica Neue","Hiragino Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif}</style>
-<rect width="100%" height="100%" fill="white"/>
-<text x="14" y="33" font-size="24" font-weight="700" text-anchor="start" fill="#006766">(a)</text>
-<text x="60" y="33" font-size="25" font-weight="700" text-anchor="start" fill="#14283C">回合起點的固定狀態重播</text>
-<text x="986" y="33" font-size="21" font-weight="400" text-anchor="end" fill="#425669">共用參考歷史，逐回合比較</text>
-<rect x="16" y="104" width="198" height="87" fill="#F0F3F6" stroke="#94A5B3" stroke-width="1.8" rx="6"/>
-<text x="115.0" y="141.5" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">同一回合起點</text>
-<text x="115.0" y="171.5" font-size="21" font-weight="400" text-anchor="middle" fill="#425669">加入當回合指令</text>
-<rect x="308" y="65" width="202" height="66" fill="#ffffff" stroke="#425669" stroke-width="1.8" rx="6"/>
-<text x="409.0" y="106.0" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">策略甲的排名</text>
-<rect x="308" y="165" width="202" height="66" fill="#E1F3F0" stroke="#006766" stroke-width="1.8" rx="6"/>
-<text x="409.0" y="206.0" font-size="23" font-weight="700" text-anchor="middle" fill="#006766">策略乙的排名</text>
-<path d="M214 147H260V98H305" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
-<path d="M260 147V198H305" stroke="#006766" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
-<path d="M510 98H556V147H601" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
-<path d="M510 198H556V147" stroke="#006766" fill="none" stroke-width="2.4" stroke-linejoin="round"/>
-<rect x="604" y="103" width="166" height="88" fill="#ffffff" stroke="#425669" stroke-width="1.8" rx="6"/>
-<text x="687.0" y="141.0" font-size="22" font-weight="700" text-anchor="middle" fill="#14283C">排名評估</text>
-<text x="687.0" y="171.0" font-size="21" font-weight="400" text-anchor="middle" fill="#425669">比對工具集合</text>
-<rect x="821" y="103" width="163" height="88" fill="#F0F3F6" stroke="#94A5B3" stroke-width="1.8" rx="6"/>
-<text x="902.5" y="141.0" font-size="22" font-weight="700" text-anchor="middle" fill="#14283C">當回合首批</text>
-<text x="902.5" y="171.0" font-size="21" font-weight="400" text-anchor="middle" fill="#425669">參考呼叫</text>
-<path d="M821 147H773" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)" stroke-dasharray="8 6"/>
-<path d="M902 191V263H115V194" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
-<rect x="247" y="245" width="514" height="35" fill="#ffffff" stroke="none" stroke-width="1.8" rx="0"/>
-<text x="504" y="271" font-size="22" font-weight="700" text-anchor="middle" fill="#14283C">重播參考呼叫，建立下一回合的共同歷史</text>
-<path d="M14 304H986" stroke="#94A5B3" fill="none" stroke-width="1.4" stroke-linejoin="round"/>
-<text x="14" y="344" font-size="24" font-weight="700" text-anchor="start" fill="#006766">(b)</text>
-<text x="60" y="344" font-size="25" font-weight="700" text-anchor="start" fill="#14283C">配對閉環執行</text>
-<text x="986" y="344" font-size="21" font-weight="400" text-anchor="end" fill="#425669">各組從同一初始環境出發</text>
-<rect x="16" y="367" width="175" height="59" fill="#ffffff" stroke="#425669" stroke-width="1.8" rx="6"/>
-<text x="103.5" y="404.5" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">策略甲篩選</text>
-<rect x="239" y="367" width="205" height="59" fill="#ffffff" stroke="#425669" stroke-width="1.8" rx="6"/>
-<text x="341.5" y="404.5" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">選工具並填參數</text>
-<rect x="492" y="367" width="199" height="59" fill="#ffffff" stroke="#425669" stroke-width="1.8" rx="6"/>
-<text x="591.5" y="404.5" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">執行工具呼叫</text>
-<path d="M191 397H236" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
-<path d="M444 397H489" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
-<path d="M592 426V454H103V429" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
-<rect x="193" y="434" width="320" height="36" fill="#ffffff" stroke="none" stroke-width="1.8" rx="0"/>
-<text x="353" y="462" font-size="21" font-weight="700" text-anchor="middle" fill="#425669">以甲組回應更新自身歷史</text>
-<path d="M691 397H806" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)" stroke-dasharray="8 6"/>
-<text x="747" y="386" font-size="20" font-weight="400" text-anchor="middle" fill="#425669">終止後</text>
-<rect x="809" y="367" width="174" height="59" fill="#F0F3F6" stroke="#94A5B3" stroke-width="1.8" rx="6"/>
-<text x="896.0" y="404.5" font-size="22" font-weight="700" text-anchor="middle" fill="#14283C">甲組成敗判定</text>
-<rect x="16" y="479" width="175" height="59" fill="#E1F3F0" stroke="#006766" stroke-width="1.8" rx="6"/>
-<text x="103.5" y="516.5" font-size="23" font-weight="700" text-anchor="middle" fill="#006766">策略乙篩選</text>
-<rect x="239" y="479" width="205" height="59" fill="#E1F3F0" stroke="#006766" stroke-width="1.8" rx="6"/>
-<text x="341.5" y="516.5" font-size="23" font-weight="700" text-anchor="middle" fill="#006766">選工具並填參數</text>
-<rect x="492" y="479" width="199" height="59" fill="#E1F3F0" stroke="#006766" stroke-width="1.8" rx="6"/>
-<text x="591.5" y="516.5" font-size="23" font-weight="700" text-anchor="middle" fill="#006766">執行工具呼叫</text>
-<path d="M191 509H236" stroke="#006766" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
-<path d="M444 509H489" stroke="#006766" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
-<path d="M592 538V566H103V541" stroke="#006766" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
-<rect x="193" y="546" width="320" height="36" fill="#ffffff" stroke="none" stroke-width="1.8" rx="0"/>
-<text x="353" y="574" font-size="21" font-weight="700" text-anchor="middle" fill="#006766">以乙組回應更新自身歷史</text>
-<path d="M691 509H806" stroke="#006766" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)" stroke-dasharray="8 6"/>
-<text x="747" y="498" font-size="20" font-weight="400" text-anchor="middle" fill="#006766">終止後</text>
-<rect x="809" y="479" width="174" height="59" fill="#F0F3F6" stroke="#94A5B3" stroke-width="1.8" rx="6"/>
-<text x="896.0" y="516.5" font-size="22" font-weight="700" text-anchor="middle" fill="#14283C">乙組成敗判定</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 688" width="1000" height="688">
+<title>固定狀態重播與配對閉環的歷史更新流程</title>
+<defs><marker id="a0" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#222222"/></marker><marker id="a1" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#444444"/></marker><marker id="a2" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#101010"/></marker><marker id="a3" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#777777"/></marker><marker id="a4" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#ffffff"/></marker></defs>
+<style>text{font-family:"Nimbus Roman No9 L","AR PL KaitiM Big5","Times","BiauKaiTC",serif}</style>
+<text x="14" y="33" font-size="24" font-weight="700" text-anchor="start" fill="#101010">(a)</text>
+<text x="60" y="33" font-size="25" font-weight="700" text-anchor="start" fill="#222222">回合起點的固定狀態重播</text>
+<text x="986" y="33" font-size="20" font-weight="400" text-anchor="end" fill="#444444">共用參考歷史，逐回合配對</text>
+<rect x="16" y="92" width="202" height="86" fill="#DDDDDD" fill-opacity="0.20" stroke="#777777" stroke-width="1.8" rx="6"/>
+<text x="117.0" y="128.0" font-size="22" font-weight="700" text-anchor="middle" fill="#222222">同一回合起點</text>
+<text x="117.0" y="156.0" font-size="18" font-weight="400" text-anchor="middle" fill="#444444">共同歷史＋當輪指令</text>
+<rect x="306" y="56" width="204" height="62" fill="none" stroke="#444444" stroke-width="1.8" rx="6"/>
+<text x="408.0" y="95.0" font-size="22" font-weight="700" text-anchor="middle" fill="#222222">D 組無圖重排</text>
+<rect x="306" y="152" width="204" height="62" fill="#AAAAAA" fill-opacity="0.20" stroke="#101010" stroke-width="1.8" rx="6"/>
+<text x="408.0" y="191.0" font-size="22" font-weight="700" text-anchor="middle" fill="#101010">E、F 組分別重排</text>
+<path d="M218 135H260V87H303" stroke="#444444" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<path d="M260 135V183H303" stroke="#101010" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
+<path d="M510 87H554V135H598" stroke="#444444" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<path d="M510 183H554V135" stroke="#101010" fill="none" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="601" y="92" width="170" height="86" fill="none" stroke="#444444" stroke-width="1.8" rx="6"/>
+<text x="686.0" y="128.0" font-size="22" font-weight="700" text-anchor="middle" fill="#222222">排名評估</text>
+<text x="686.0" y="156.0" font-size="18" font-weight="400" text-anchor="middle" fill="#444444">比對命中與進出</text>
+<rect x="820" y="92" width="164" height="86" fill="#DDDDDD" fill-opacity="0.20" stroke="#777777" stroke-width="1.8" rx="6"/>
+<text x="902.0" y="128.0" font-size="22" font-weight="700" text-anchor="middle" fill="#222222">當回合參考呼叫</text>
+<text x="902.0" y="156.0" font-size="18" font-weight="400" text-anchor="middle" fill="#444444">排名後才讀取</text>
+<path d="M820 135H774" stroke="#444444" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)" stroke-dasharray="8 6"/>
+<path d="M902 178V242H117V181" stroke="#444444" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<text x="510" y="272" font-size="21" font-weight="700" text-anchor="middle" fill="#222222">重播官方參考呼叫，建立下一回合的共同歷史</text>
+<path d="M14 298H986" stroke="#777777" fill="none" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="14" y="338" font-size="24" font-weight="700" text-anchor="start" fill="#101010">(b)</text>
+<text x="60" y="338" font-size="25" font-weight="700" text-anchor="start" fill="#222222">固定名額的同題配對閉環</text>
+<text x="986" y="338" font-size="20" font-weight="400" text-anchor="end" fill="#444444">每題重置環境，各組獨立推進</text>
+<rect x="16" y="362" width="178" height="58" fill="none" stroke="#444444" stroke-width="1.8" rx="6"/>
+<text x="105.0" y="399.0" font-size="22" font-weight="700" text-anchor="middle" fill="#222222">C2 無圖重排</text>
+<rect x="238" y="362" width="206" height="58" fill="none" stroke="#444444" stroke-width="1.8" rx="6"/>
+<text x="341.0" y="399.0" font-size="21" font-weight="700" text-anchor="middle" fill="#222222">E4B 選工具填參數</text>
+<rect x="490" y="362" width="198" height="58" fill="none" stroke="#444444" stroke-width="1.8" rx="6"/>
+<text x="589.0" y="399.0" font-size="21" font-weight="700" text-anchor="middle" fill="#222222">環境執行並回傳</text>
+<path d="M194 391H235" stroke="#444444" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<path d="M444 391H487" stroke="#444444" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<path d="M589 420V446H105V423" stroke="#444444" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<text x="347" y="473" font-size="19" font-weight="700" text-anchor="middle" fill="#444444">依 C2 的執行回應更新自身歷史</text>
+<path d="M688 391H805" stroke="#444444" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)" stroke-dasharray="8 6"/>
+<text x="746" y="381" font-size="19" font-weight="400" text-anchor="middle" fill="#444444">終止後</text>
+<rect x="808" y="362" width="176" height="58" fill="#DDDDDD" fill-opacity="0.20" stroke="#777777" stroke-width="1.8" rx="6"/>
+<text x="896.0" y="399.0" font-size="21" font-weight="700" text-anchor="middle" fill="#222222">C2 成敗驗證</text>
+<rect x="16" y="496" width="178" height="58" fill="#AAAAAA" fill-opacity="0.20" stroke="#101010" stroke-width="1.8" rx="6"/>
+<text x="105.0" y="533.0" font-size="22" font-weight="700" text-anchor="middle" fill="#101010">C4 擴展＋文字</text>
+<rect x="238" y="496" width="206" height="58" fill="#AAAAAA" fill-opacity="0.20" stroke="#101010" stroke-width="1.8" rx="6"/>
+<text x="341.0" y="533.0" font-size="21" font-weight="700" text-anchor="middle" fill="#101010">E4B 選工具填參數</text>
+<rect x="490" y="496" width="198" height="58" fill="#AAAAAA" fill-opacity="0.20" stroke="#101010" stroke-width="1.8" rx="6"/>
+<text x="589.0" y="533.0" font-size="21" font-weight="700" text-anchor="middle" fill="#101010">環境執行並回傳</text>
+<path d="M194 525H235" stroke="#101010" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
+<path d="M444 525H487" stroke="#101010" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
+<path d="M589 554V580H105V557" stroke="#101010" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
+<text x="347" y="607" font-size="19" font-weight="700" text-anchor="middle" fill="#101010">依 C4 的執行回應更新自身歷史</text>
+<path d="M688 525H805" stroke="#101010" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)" stroke-dasharray="8 6"/>
+<text x="746" y="515" font-size="19" font-weight="400" text-anchor="middle" fill="#101010">終止後</text>
+<rect x="808" y="496" width="176" height="58" fill="#DDDDDD" fill-opacity="0.20" stroke="#777777" stroke-width="1.8" rx="6"/>
+<text x="896.0" y="533.0" font-size="21" font-weight="700" text-anchor="middle" fill="#222222">C4 成敗驗證</text>
+<path d="M16 628H984" stroke="#777777" stroke-width="1.4"/><text x="500" y="666" text-anchor="middle" font-size="22" fill="#222222">任務成敗按同題配對。比較必要工具保留率時，須另核對歷史前綴與持續需求。</text></svg>

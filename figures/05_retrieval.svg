@@ -1,27 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 565" width="1000" height="565">
 <title>ToolBench 初始檢索的配對得失</title>
 <defs><marker id="a0" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#14283C"/></marker><marker id="a1" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#425669"/></marker><marker id="a2" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#006766"/></marker><marker id="a3" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#94A5B3"/></marker><marker id="a4" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#ffffff"/></marker>
-</defs><style>text{font-family:"Helvetica Neue","Hiragino Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif}</style>
-<rect width="100%" height="100%" fill="white"/>
+</defs><style>text{font-family:"Nimbus Roman No9 L","AR PL KaitiM Big5","Times","BiauKaiTC",serif}</style>
 <text x="14" y="32" font-size="24" font-weight="700" text-anchor="start" fill="#006766">(a)</text>
 <text x="60" y="32" font-size="25" font-weight="700" text-anchor="start" fill="#14283C">三種方法的前十名完整覆蓋題數</text>
 <text x="986" y="32" font-size="21" font-weight="400" text-anchor="end" fill="#425669">ToolBench 開發集 500 題</text>
-<rect x="16" y="135" width="179" height="98" fill="#F0F3F6" stroke="#94A5B3" stroke-width="1.8" rx="6"/>
+<rect x="16" y="135" width="179" height="98" fill="#F0F3F6" fill-opacity="0.25" stroke="#94A5B3" stroke-width="1.8" rx="6"/>
 <text x="105.5" y="178.0" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">使用者指令</text>
 <text x="105.5" y="208.0" font-size="21" font-weight="400" text-anchor="middle" fill="#425669">2,024 項工具</text>
 <path d="M195 184H223V114H260" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
-<rect x="263" y="66" width="245" height="97" fill="#ffffff" stroke="#425669" stroke-width="1.8" rx="6"/>
+<rect x="263" y="66" width="245" height="97" fill="#ffffff" fill-opacity="0.25" stroke="#425669" stroke-width="1.8" rx="6"/>
 <text x="385.5" y="108.5" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">BM25 與 BGE-M3</text>
 <text x="385.5" y="138.5" font-size="21" font-weight="400" text-anchor="middle" fill="#425669">RRF 融合取前 30 名</text>
-<rect x="574" y="52" width="233" height="58" fill="#ffffff" stroke="#425669" stroke-width="1.8" rx="6"/>
+<rect x="574" y="52" width="233" height="58" fill="#ffffff" fill-opacity="0.25" stroke="#425669" stroke-width="1.8" rx="6"/>
 <text x="690.5" y="89.0" font-size="22" font-weight="700" text-anchor="middle" fill="#14283C">A2　沿用融合排名</text>
 <path d="M807 81H853" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
 <text x="922" y="89" font-size="24" font-weight="700" text-anchor="middle" fill="#14283C">251 題</text>
-<rect x="574" y="151" width="233" height="58" fill="#E1F3F0" stroke="#006766" stroke-width="1.8" rx="6"/>
+<rect x="574" y="151" width="233" height="58" fill="#E1F3F0" fill-opacity="0.25" stroke="#006766" stroke-width="1.8" rx="6"/>
 <text x="690.5" y="188.0" font-size="22" font-weight="700" text-anchor="middle" fill="#006766">A5　Decider 重排</text>
 <path d="M807 180H853" stroke="#006766" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
 <text x="922" y="188" font-size="24" font-weight="700" text-anchor="middle" fill="#006766">310 題</text>
-<rect x="574" y="250" width="233" height="58" fill="#ffffff" stroke="#425669" stroke-width="1.8" rx="6"/>
+<rect x="574" y="250" width="233" height="58" fill="#ffffff" fill-opacity="0.25" stroke="#425669" stroke-width="1.8" rx="6"/>
 <text x="690.5" y="287.0" font-size="22" font-weight="700" text-anchor="middle" fill="#14283C">A6　全池逐項評分</text>
 <path d="M807 279H853" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
 <text x="922" y="287" font-size="24" font-weight="700" text-anchor="middle" fill="#14283C">322 題</text>

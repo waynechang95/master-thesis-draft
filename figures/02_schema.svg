@@ -1,46 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 508" width="1000" height="508">
-<title>欄位的供應方向與圖鄰居的檢索方向</title>
-<defs><marker id="a0" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#14283C"/></marker><marker id="a1" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#425669"/></marker><marker id="a2" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#006766"/></marker><marker id="a3" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#94A5B3"/></marker><marker id="a4" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#ffffff"/></marker>
-</defs><style>text{font-family:"Helvetica Neue","Hiragino Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif}</style>
-<rect width="100%" height="100%" fill="white"/>
-<text x="14" y="32" font-size="24" font-weight="700" text-anchor="start" fill="#006766">(a)</text>
-<text x="60" y="32" font-size="25" font-weight="700" text-anchor="start" fill="#14283C">公開規格中的欄位相依關係</text>
-<text x="986" y="32" font-size="21" font-weight="400" text-anchor="end" fill="#425669">BFCL 工單案例</text>
-<rect x="16" y="67" width="271" height="100" fill="#E1F3F0" stroke="#006766" stroke-width="1.8" rx="6"/>
-<text x="151.5" y="111.0" font-size="25" font-weight="700" text-anchor="middle" fill="#006766">create_ticket</text>
-<text x="151.5" y="141.0" font-size="21" font-weight="400" text-anchor="middle" fill="#14283C">建立工單，輸出 id</text>
-<rect x="713" y="67" width="271" height="100" fill="#ffffff" stroke="#425669" stroke-width="1.8" rx="6"/>
-<text x="848.5" y="111.0" font-size="25" font-weight="700" text-anchor="middle" fill="#14283C">resolve_ticket</text>
-<text x="848.5" y="141.0" font-size="21" font-weight="400" text-anchor="middle" fill="#425669">處理工單，輸入 ticket_id</text>
-<path d="M287 98H709" stroke="#14283C" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a0)"/>
-<text x="500" y="82" font-size="22" font-weight="700" text-anchor="middle" fill="#14283C">欄位供應方向</text>
-<path d="M713 137H290" stroke="#006766" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)" stroke-dasharray="8 6"/>
-<text x="500" y="170" font-size="22" font-weight="700" text-anchor="middle" fill="#006766">由種子沿入邊查找</text>
-<text x="500" y="216" font-size="22" font-weight="400" text-anchor="middle" fill="#425669">欄位語意相同（工單編號），且純量型別一致。</text>
-<path d="M14 239H986" stroke="#94A5B3" fill="none" stroke-width="1.4" stroke-linejoin="round"/>
-<text x="14" y="278" font-size="24" font-weight="700" text-anchor="start" fill="#006766">(b)</text>
-<text x="60" y="278" font-size="25" font-weight="700" text-anchor="start" fill="#14283C">固定歷史下的候選擴展</text>
-<text x="986" y="278" font-size="21" font-weight="400" text-anchor="end" fill="#425669">128 個工具，兩組各取 10 項</text>
-<rect x="16" y="343" width="179" height="94" fill="#F0F3F6" stroke="#94A5B3" stroke-width="1.8" rx="6"/>
-<text x="105.5" y="384.0" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">BM25</text>
-<text x="105.5" y="414.0" font-size="21" font-weight="400" text-anchor="middle" fill="#425669">保留前 30 名</text>
-<path d="M195 390H225V338H258" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
-<path d="M225 390V443H258" stroke="#006766" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
-<rect x="261" y="304" width="365" height="68" fill="#ffffff" stroke="#425669" stroke-width="1.8" rx="6"/>
-<text x="443.5" y="346.0" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">無圖組　沿用原 30 項</text>
-<rect x="261" y="399" width="365" height="87" fill="#E1F3F0" stroke="#006766" stroke-width="1.8" rx="6"/>
-<text x="443.5" y="436.5" font-size="22" font-weight="700" text-anchor="middle" fill="#006766">圖組　以 BM25 前十名為種子</text>
-<text x="443.5" y="466.5" font-size="21" font-weight="400" text-anchor="middle" fill="#14283C">併入入邊與出邊的一跳鄰居</text>
-<path d="M626 338H675" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
-<rect x="678" y="305" width="163" height="66" fill="#F0F3F6" stroke="#94A5B3" stroke-width="1.8" rx="6"/>
-<text x="759.5" y="346.0" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">Decider</text>
-<path d="M841 338H879" stroke="#425669" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
-<rect x="882" y="305" width="102" height="66" fill="#ffffff" stroke="#425669" stroke-width="1.8" rx="6"/>
-<text x="933.0" y="346.0" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">前十名</text>
-<path d="M626 443H675" stroke="#006766" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
-<rect x="678" y="410" width="163" height="66" fill="#F0F3F6" stroke="#94A5B3" stroke-width="1.8" rx="6"/>
-<text x="759.5" y="451.0" font-size="23" font-weight="700" text-anchor="middle" fill="#14283C">Decider</text>
-<path d="M841 443H879" stroke="#006766" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
-<rect x="882" y="410" width="102" height="66" fill="#E1F3F0" stroke="#006766" stroke-width="1.8" rx="6"/>
-<text x="933.0" y="451.0" font-size="23" font-weight="700" text-anchor="middle" fill="#006766">前十名</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 578" width="1000" height="578">
+<title>公開規格的欄位供應約束與一跳候選擴展</title>
+<defs><marker id="a0" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#222222"/></marker><marker id="a1" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#444444"/></marker><marker id="a2" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#101010"/></marker><marker id="a3" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#777777"/></marker><marker id="a4" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#ffffff"/></marker></defs>
+<style>text{font-family:"Nimbus Roman No9 L","AR PL KaitiM Big5","Times","BiauKaiTC",serif}</style>
+<text x="14" y="32" font-size="24" font-weight="700" text-anchor="start" fill="#101010">(a)</text>
+<text x="60" y="32" font-size="25" font-weight="700" text-anchor="start" fill="#222222">公開規格中的欄位相依約束</text>
+<text x="986" y="32" font-size="20" font-weight="400" text-anchor="end" fill="#444444">BFCL 工單案例</text>
+<rect x="16" y="62" width="274" height="96" fill="#AAAAAA" fill-opacity="0.20" stroke="#101010" stroke-width="1.8" rx="6"/>
+<text x="153.0" y="103.0" font-size="24" font-weight="700" text-anchor="middle" fill="#101010">create_ticket</text>
+<text x="153.0" y="131.0" font-size="20" font-weight="400" text-anchor="middle" fill="#222222">建立工單，輸出 id</text>
+<rect x="710" y="62" width="274" height="96" fill="none" stroke="#444444" stroke-width="1.8" rx="6"/>
+<text x="847.0" y="103.0" font-size="24" font-weight="700" text-anchor="middle" fill="#222222">resolve_ticket</text>
+<text x="847.0" y="131.0" font-size="20" font-weight="400" text-anchor="middle" fill="#444444">處理工單，輸入 ticket_id</text>
+<path d="M290 92H706" stroke="#222222" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="500" y="78" font-size="21" font-weight="700" text-anchor="middle" fill="#222222">欄位供應方向（資料流向）</text>
+<path d="M710 130H294" stroke="#101010" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)" stroke-dasharray="8 6"/>
+<text x="500" y="162" font-size="21" font-weight="700" text-anchor="middle" fill="#101010">由檢索種子沿入邊反查上游工具</text>
+<text x="500" y="198" font-size="20" font-weight="400" text-anchor="middle" fill="#444444">建邊約束：兩欄位同指工單編號且純量型別一致；異實體（如交易編號）不建邊。</text>
+<path d="M14 222H986" stroke="#777777" fill="none" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="14" y="260" font-size="24" font-weight="700" text-anchor="start" fill="#101010">(b)</text>
+<text x="60" y="260" font-size="25" font-weight="700" text-anchor="start" fill="#222222">固定歷史下區分候選擴展與關係文字</text>
+<text x="986" y="260" font-size="20" font-weight="400" text-anchor="end" fill="#444444">各組最終皆取前 10 名</text>
+<rect x="16" y="368" width="172" height="96" fill="#DDDDDD" fill-opacity="0.20" stroke="#777777" stroke-width="1.8" rx="6"/>
+<text x="102.0" y="409.0" font-size="22" font-weight="700" text-anchor="middle" fill="#222222">BM25 初篩</text>
+<text x="102.0" y="437.0" font-size="19" font-weight="400" text-anchor="middle" fill="#444444">保留前 30 名</text>
+<path d="M188 416H222V318H254" stroke="#444444" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<path d="M188 416H254" stroke="#101010" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
+<path d="M222 416V514H254" stroke="#101010" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
+<rect x="257" y="286" width="356" height="64" fill="none" stroke="#444444" stroke-width="1.8" rx="6"/>
+<text x="435.0" y="326.0" font-size="21" font-weight="700" text-anchor="middle" fill="#222222">無圖重排組　沿用原前 30 名</text>
+<path d="M613 318H654" stroke="#444444" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<rect x="657" y="286" width="186" height="64" fill="#DDDDDD" fill-opacity="0.20" stroke="#777777" stroke-width="1.8" rx="6"/>
+<text x="750.0" y="326.0" font-size="21" font-weight="700" text-anchor="middle" fill="#222222">Decider 重排</text>
+<path d="M843 318H878" stroke="#444444" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a1)"/>
+<rect x="881" y="286" width="103" height="64" fill="none" stroke="#444444" stroke-width="1.8" rx="6"/>
+<text x="932.5" y="326.0" font-size="21" font-weight="700" text-anchor="middle" fill="#222222">前 10 名</text>
+<rect x="257" y="378" width="356" height="76" fill="#AAAAAA" fill-opacity="0.20" stroke="#101010" stroke-width="1.8" rx="6"/>
+<text x="435.0" y="409.0" font-size="21" font-weight="700" text-anchor="middle" fill="#101010">圖擴展組　前 10 名為種子</text>
+<text x="435.0" y="437.0" font-size="18" font-weight="400" text-anchor="middle" fill="#222222">併入前 30 名外的一跳入出邊鄰居</text>
+<path d="M613 416H654" stroke="#101010" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
+<rect x="657" y="384" width="186" height="64" fill="#DDDDDD" fill-opacity="0.20" stroke="#777777" stroke-width="1.8" rx="6"/>
+<text x="750.0" y="424.0" font-size="21" font-weight="700" text-anchor="middle" fill="#222222">Decider 重排</text>
+<path d="M843 416H878" stroke="#101010" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
+<rect x="881" y="384" width="103" height="64" fill="#AAAAAA" fill-opacity="0.20" stroke="#101010" stroke-width="1.8" rx="6"/>
+<text x="932.5" y="424.0" font-size="21" font-weight="700" text-anchor="middle" fill="#101010">前 10 名</text>
+<rect x="257" y="476" width="356" height="76" fill="#AAAAAA" fill-opacity="0.20" stroke="#101010" stroke-width="1.8" rx="6"/>
+<text x="435.0" y="507.0" font-size="21" font-weight="700" text-anchor="middle" fill="#101010">擴展＋文字組　固定同序擴展集</text>
+<text x="435.0" y="535.0" font-size="18" font-weight="400" text-anchor="middle" fill="#222222">不額外增減待評工具</text>
+<path d="M613 514H654" stroke="#101010" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
+<rect x="657" y="476" width="186" height="76" fill="#AAAAAA" fill-opacity="0.20" stroke="#101010" stroke-width="1.8" rx="6"/>
+<text x="750.0" y="507.0" font-size="21" font-weight="700" text-anchor="middle" fill="#101010">Decider 重排</text>
+<text x="750.0" y="535.0" font-size="18" font-weight="400" text-anchor="middle" fill="#222222">附加欄位關係文字</text>
+<path d="M843 514H878" stroke="#101010" fill="none" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a2)"/>
+<rect x="881" y="482" width="103" height="64" fill="#AAAAAA" fill-opacity="0.20" stroke="#101010" stroke-width="1.8" rx="6"/>
+<text x="932.5" y="522.0" font-size="21" font-weight="700" text-anchor="middle" fill="#101010">前 10 名</text>
 </svg>
